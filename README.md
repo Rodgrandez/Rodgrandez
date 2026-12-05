@@ -19,7 +19,7 @@ the MSc in Artificial Intelligence at UPC.
 
 **Research**
 - [A high frequency indicator of credit in Peru: A Random Forests and dynamic network connectedness approach](https://doi.org/10.1016/j.latcb.2026.100204) — *Latin American Journal of Central Banking* (2026)
-- [Nowcasting and backcasting credit with mixed-frequency data and machine learning: Evidence from Peru](https://doi.org/10.1016/j.iref.2026.106096) — *International Review of Economics and Finance* (2026), open access
+- [Nowcasting and backcasting credit with mixed-frequency data and machine learning: Evidence from Peru](https://doi.org/10.1016/j.iref.2026.106096) — *International Review of Economics and Finance* (2026, in press), open access
 - [Machine learning methods to forecast inflation in Peru](https://www.bcrp.gob.pe/docs/Publicaciones/Revista-Moneda/moneda-200/moneda-200-01.pdf) — *Revista Moneda* No. 200, BCRP (2024, in Spanish)
 - [A Leading Indicator for the Peruvian Economic Real Activity](https://www.bcrp.gob.pe/docs/Publicaciones/Documentos-de-Trabajo/2017/documento-de-trabajo-01-2017.pdf) — BCRP Working Paper No. 2017-01 (2017)
 
